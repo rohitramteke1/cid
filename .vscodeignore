@@ -1,0 +1,36 @@
+# Source files (compiled to out/)
+src/**
+
+# TypeScript config
+tsconfig.json
+**/*.ts
+
+# Test config and files
+vitest.config.ts
+test/**
+tests/**
+.vscode-test/**
+
+# Dev tooling
+.vscode/**
+.git/**
+.gitignore
+.DS_Store
+
+# Package artifacts
+*.vsix
+package-lock.json
+
+# Dev-only images (not needed at runtime)
+images/acp-pradyuman.png
+
+# Typo fix: was "extenstion" (wrong), correct entries below
+out/extension.js.map
+out/alert-gate.js.map
+out/audio.js.map
+out/commands.js.map
+out/diagnostics-monitor.js.map
+out/execution-monitor.js.map
+out/settings-webview.js.map
+out/settings.js.map
+out/status-bar.js.map
